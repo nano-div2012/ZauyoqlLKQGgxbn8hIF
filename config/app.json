@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Rihana Premium",
+  "packageName": "com.apk.rihanapremium",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "wifi_state"
+  ]
 }
